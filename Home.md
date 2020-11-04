@@ -1,1 +1,1 @@
-Welcome to the duck wiki!
+Welcome to the Duck wiki!
